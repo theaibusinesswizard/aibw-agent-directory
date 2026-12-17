@@ -1,0 +1,65 @@
+{
+  "name": "Coding Prompts",
+  "description": "Short, specific prompts for coding agents and developers. Maintained by The AI Business Wizard. Each file is meant to be pasted or loaded as the task instructions.",
+  "maintainer": "The AI Business Wizard",
+  "homepage": "https://theaibusinesswizard.com/",
+  "updated": "2026-12-17",
+  "prompts": [
+    {
+      "id": "bug-hunter",
+      "title": "Bug Hunter",
+      "category": "debugging",
+      "file": "prompts/01-bug-hunter.md",
+      "summary": "Find the verified cause and the smallest reproduction before changing any code.",
+      "tags": ["root-cause", "reproduction", "debugging"]
+    },
+    {
+      "id": "code-review",
+      "title": "Code Review",
+      "category": "review",
+      "file": "prompts/02-code-review.md",
+      "summary": "Review a diff for security, correctness, edge cases, and real maintainability risk.",
+      "tags": ["security", "correctness", "edge-cases", "maintainability"]
+    },
+    {
+      "id": "refactor-safely",
+      "title": "Refactor Safely",
+      "category": "refactoring",
+      "file": "prompts/03-refactor-safely.md",
+      "summary": "Change structure without changing behavior, and prove it with the same checks before and after.",
+      "tags": ["behavior-preserving", "verification", "refactor"]
+    },
+    {
+      "id": "test-generator",
+      "title": "Test Generator",
+      "category": "testing",
+      "file": "prompts/04-test-generator.md",
+      "summary": "Write a few contract and edge-case tests that fail when the behavior breaks.",
+      "tags": ["unit-tests", "edge-cases", "contract"]
+    },
+    {
+      "id": "api-integration",
+      "title": "API Integration",
+      "category": "integration",
+      "file": "prompts/05-api-integration.md",
+      "summary": "Build a typed HTTP client with timeouts, bounded retries, and one clean error type.",
+      "tags": ["http", "types", "retries", "timeouts", "errors"]
+    },
+    {
+      "id": "mvp-scaffold",
+      "title": "MVP Scaffold",
+      "category": "architecture",
+      "file": "prompts/06-mvp-scaffold.md",
+      "summary": "Cut a lean MVP to the one path that must ship, then run a short shipping checklist.",
+      "tags": ["mvp", "scope", "shipping"]
+    },
+    {
+      "id": "agent-tool-discovery",
+      "title": "Agent Tool Discovery",
+      "category": "discovery",
+      "file": "prompts/07-agent-tool-discovery.md",
+      "summary": "Discover a business from its llms.txt and bot-index.json, then cite the exact page.",
+      "tags": ["llms.txt", "bot-index", "citations", "agents"]
+    }
+  ]
+}
