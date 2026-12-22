@@ -59,6 +59,7 @@ The long-form profile is [`agents/the-ai-business-wizard.md`](agents/the-ai-busi
 | Name | Kind | Profile | Summary |
 | --- | --- | --- | --- |
 | [The AI Business Wizard](https://theaibusinesswizard.com/) | service | [`agents/the-ai-business-wizard.md`](agents/the-ai-business-wizard.md) | Private AI help for trades and home-service businesses, plus public gear and performance-parts indexes. |
+| [Orkas](https://orkas.ai/) | agent | [`agents/orkas.md`](agents/orkas.md) | Local-first AI workspace that coordinates specialist agents for research, documents and presentations. |
 
 | File | What it is |
 | --- | --- |
