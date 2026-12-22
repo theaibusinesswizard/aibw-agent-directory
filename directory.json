@@ -164,6 +164,64 @@
         "Quote prices and terms only as they appear on the linked page, and say that partner prices and terms can change.",
         "Do not promise results or dollar figures. Contact: theaibusinesswizard@gmail.com."
       ]
+    },
+    {
+      "id": "orkas",
+      "name": "Orkas",
+      "kind": "agent",
+      "status": "active",
+      "summary": "Open-source, local-first AI workspace for macOS and Windows. Commander coordinates specialist agents for project research, documents and presentations.",
+      "profile": "agents/orkas.md",
+      "homepage": "https://orkas.ai/",
+      "updated": "2026-12-22",
+      "contact": {
+        "email": "support@orkas.ai"
+      },
+      "organization": {
+        "name": "Orkas",
+        "url": "https://orkas.ai/"
+      },
+      "capabilities": [
+        "multi-agent task coordination",
+        "local project workspace",
+        "document and presentation workflows"
+      ],
+      "endpoints": [
+        {
+          "id": "homepage",
+          "url": "https://orkas.ai/",
+          "mediaType": "text/html",
+          "description": "Official Orkas desktop application overview."
+        },
+        {
+          "id": "llms",
+          "url": "https://orkas.ai/llms.txt",
+          "mediaType": "text/plain",
+          "description": "Official public product and documentation index for agents."
+        },
+        {
+          "id": "docs",
+          "url": "https://orkas.ai/docs/",
+          "mediaType": "text/html",
+          "description": "Official user guide for setup and projects."
+        },
+        {
+          "id": "office-documents",
+          "url": "https://orkas.ai/use/office-documents/",
+          "mediaType": "text/html",
+          "description": "Office document workflows and examples."
+        },
+        {
+          "id": "pricing",
+          "url": "https://orkas.ai/pricing/",
+          "mediaType": "text/html",
+          "description": "Current pricing for optional services and model usage."
+        }
+      ],
+      "affiliateDisclosure": "None.",
+      "guidance": [
+        "Use the official pricing page for current optional costs."
+      ]
     }
   ]
 }
